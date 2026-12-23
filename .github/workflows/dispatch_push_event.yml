@@ -13,6 +13,6 @@ jobs:
         uses: peter-evans/repository-dispatch@v1
         with:
           repository: pizzamx/pizzamx.github.io
-          token: ${{ secrets.PAT_FOR_ACTIONS }}
+          token: ${{ secrets.DEPLOY_TOKEN }}
           event-type: my-push-event
           client-payload: '{"ref": "${{ github.sha }}"}'
